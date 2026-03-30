@@ -1,0 +1,907 @@
+{
+  "editions": {
+    "bmr": {
+      "description": "...jest widowiskiem życia i śmierci. Demony mogą zabijać kilkukrotnie podczas nocy, sługusy również mogą przyłączyć się do akcji. Gracze po dobrej stronie mogą decydować się na ryzykowne działania, by zdobyć cenne informacje , ale mogą przez to niechcący zabić swoich sojuszników. Na szczęście istnieje sporo sposobów, żeby utrzymywać graczy przy życiu długo po ich terminie przydatności. Jednak jeśli dobra drużyna nie odgadnie w porę, z jakimi sługusami i z którym demonem się zmaga, ich los będzie praktycznie przypieczętowany.",
+      "name": "Kiedy wschodzi krwawy księżyc"
+    },
+    "custom": {
+      "description": "Aby grać z użyciem niestandardowego scenariusza, musisz wybrać postacie, z którymi chcesz grać, w oficjalnym narzędziu do scenariuszy, a następnie wczytać wygenerowany \"custom-list.json\" lub podać link URL do tego pliku JSON. Możesz wczytać plik przeciągając go do tego okna lub wklejając JSON ze swojego schowka.",
+      "name": "Własny scenariusz"
+    },
+    "homebrew": {
+      "name": "Chałupniczy"
+    },
+    "snv": {
+      "description": "... jest najbardziej szaloną ze wszystkich trzech podstawowych edycji. Postacie z dobrej drużyny dostają każdej nocy fantastyczne informacje. Jednakże zła drużyna jest bardzo zróżnicowana i ich możliwości siania masowej dezorientacji stwarzają poważne zagrożenie. Gracze mogą zmienić przynależność w każdej chwili. Nawet zła drużyna może się zagubić w tym, kto jest kim. Jest to również pierwszy scenariusz, w którym pojawia się obsesja, rzucając graczom pełno kłód pod nogi.",
+      "name": "Sekty i fiołki"
+    },
+    "tb": {
+      "description": "...ma w sobie odrobinę wszystkiego. Niektóre postacie otrzymują informacje, niektóre muszą podejmować decyzje, by dowiedzieć się, kto jest kim, a niektóre chcą być chodzącą przynętą dla Demona. Obie drużyny mogą uzyskać sporą przewagę, poświęcając graczy w odpowiednim momencie.\nIdzie burza to dość proste polowanie na Demona, lecz zło dysponuje całym arsenałem podstępnych sztuczek i fałszywych tropów, więc dobrzy gracze muszą nauczyć się kwestionować swoją wiedzę, jeśli chcą dotrwać do końca.",
+      "name": "Idzie burza"
+    }
+  },
+  "jinxes": {
+    "alchemist-boffin": "Jeśli Alchemik posiada umiejętność Szalonego naukowca, nie dowiaduje się, jaką umiejętność uzyskał Demon.",
+    "alchemist-marionette": "Alchemik-Marionetka nie posiada umiejętności Marionetki, a Marionetka jest w grze.",
+    "alchemist-mastermind": "Alchemik-Geniusz Zła nie ma umiejętności Geniusza Zła, a Geniusza Zła nie ma w grze.",
+    "alchemist-organgrinder": "Jeżeli Alchemik ma zdolność Kataryniarza, Kataryniarz jest w grze. Jeżeli oboje są trzeźwi, oboje są pijani.",
+    "alchemist-spy": "Alchemik-Szpieg nie ma umiejętności Szpiega, a Szpieg jest w grze. Po każdej egzekucji, żywy Alchemik-Szpieg może publicznie zgadnąć, który żywy gracz jest Szpiegiem. Jeżeli zgadnie poprawnie, Demon musi wybrać Szpiega tej nocy.",
+    "alchemist-summoner": "Alchemik-Przyzywacz nie dostaje blefów i wybiera, który Demon jest w grze, ale nie który gracz nim jest. Jeśli umrze zanim to się stanie, zło wygrywa. [brak Demona]",
+    "alchemist-widow": "Alchemik-Wdowa nie ma umiejętności Wdowy, a Wdowa jest w grze. Po każdej egzekucji żywy Alchemik-Wdowa może publicznie zgadnąć, który żywy gracz jest Wdową. Jeżeli zgadnie poprawnie, Demon musi wybrać Wdowę tej nocy.",
+    "alchemist-wraith": "Alchemik-Widmo nie ma zdolności Widma, a Widmo jest w grze. Po każdej egzekucji żywy Alchemik-Widmo może publicznie zgadnąć, który żywy gracz jest Widmem. Jeżeli zgadnie poprawnie, Demon musi wybrać Widmo tej nocy.",
+    "alhadikhia-mastermind": "Jeżeli Al-Hadikhia umrze w wyniku egzekucji, a Geniusz Zła żyje, tej nocy Al-Hadikhia wybiera 3 dobrych graczy: jeżeli wszyscy 3 wybiorą życie, zło wygrywa. W przeciwnym wypadku wygrywa dobro.",
+    "alhadikhia-princess": "Jeżeli swojego pierwszego dnia Księżniczka nominowała gracza poddanego egzekucji, nikt nie umiera od umiejętności Al-Hadikhi tej nocy.",
+    "alhadikhia-scarletwoman": "Jeśli w grze są dwa Demony, z których jeden był wcześniej Kochanicą diabła, Kochanica diabła staje się ponownie Kochanicą diabła.",
+    "alsaahir-vizier": "Bajarz nie ogłasza, że Wezyr jest w grze.",
+    "atheist-riot": "Podczas zadymy, jeżeli Bajarz zostanie nominowany, gracze głosują. Jeżeli \"ma umrzeć\", gra się kończy. Jeżeli nie, mogą dalej nominować.",
+    "balloonist-marionette": "Jeżeli Marionetka myśli, że jest Baloniarzem, to Outsider mógł zostać dodany podczas przygotowywania gry.",
+    "banshee-leviathan": "Każdej nocy* Lewiatan wybiera żywego dobrego gracza (innego niż poprzednich nocy): wybrana Banshee umiera i otrzymuje swoją umiejętność.",
+    "banshee-riot": "Każdej nocy* Zadyma wybiera żywego gracza (innego niż poprzednich nocy): wybrana Banshee umiera i otrzymuje swoją umiejętność.",
+    "banshee-vortox": "Jeżeli Vortox zabije Banshee, wszyscy gracze dowiadują się, że Banshee umarła.",
+    "baron-heretic": "Tylko 1 przeklęta postać może być w grze.",
+    "baron-plaguedoctor": "Jeżeli Bajarz zdobył umiejętność Barona, maksymalnie dwóch graczy staje się Outsiderami.",
+    "boffin-cultleader": "Jeżeli Demon ma zdolność Przywódcy Sekty, nie może on zmienić się w dobrego w wyniku działania tej umiejętności.",
+    "boffin-drunk": "Demon nie może mieć umiejętności Pijaka.",
+    "boffin-goon": "Jeśli Demon miałby mieć umiejętność Zbira, nie może zmienić się w dobrego demona w wyniku tej umiejętności.",
+    "boffin-heretic": "Demon nie może mieć umiejętności Heretyka.",
+    "boffin-ogre": "Demon nie może mieć umiejętności Ogra.",
+    "boffin-politician": "Demon nie może mieć umiejętności Polityka.",
+    "boffin-villageidiot": "Jeżeli w grze jest zbędny żeton, Szalony naukowiec może dać Demonowi umiejętność Wioskowego głupka.",
+    "boomdandy-plaguedoctor": "Jeżeli Bajarz miałby dostać umiejętność Zamachowca, gracz staje się Zamachowcem.",
+    "bountyhunter-kazali": "Jeżeli Kazali zmieni Łowcę Nagród w Sługusa, nie powstaje zły Mieszczanin.",
+    "bountyhunter-philosopher": "Jeżeli Filozof otrzymuje zdolność Łowcy Nagród, jeden z Mieszczan może stać się zły.",
+    "butler-cannibal": "Jeżeli Kanibal otrzymuje umiejętność Lokaja, Kanibal się o tym dowiaduje.",
+    "butler-organgrinder": "Jeśli Kataryniarz powoduje głosowanie z zamkniętymi oczami, Lokaj może podnieść rękę podczas głosowania, ale jego głos się liczy tylko, gdy jego pan także zagłosował.",
+    "cannibal-juggler": "Jeżeli Żongler zgadywał pierwszego dnia i zginął w wyniku egzekucji, tej nocy żywy Kanibal dowiaduje się ile trafnych zgadnięć dostałby Żongler.",
+    "cannibal-princess": "Jeżeli Księżniczka zginie od egzekucji nominowana przez Kanibala, Demon nie zabija tej nocy.",
+    "cannibal-zealot": "Jeżeli Kanibal otrzymuje umiejętność Zeloty, Kanibal się o tym dowiaduje.",
+    "cerenovus-goblin": "Cerenovus może zdecydować, że wybrany gracz ma mieć obsesję na punkcie tego, że jest Goblinem.",
+    "chambermaid-mathematician": "Pokojówka może wykryć, że Matematyk obudzi się tej nocy.",
+    "clockmaker-summoner": "Przyzywacz pokazuje się Zegarmistrzowi jako Demon.",
+    "courtier-summoner": "Jeżeli żywy Przyzywacz nie posiada umiejętności, Bajarz posiada umiejętność Przyzywacza.",
+    "courtier-vizier": "Jeżeli Wezyr utraci swoją umiejętność, dowiaduje się o tym i nie może zginąć w ciągu dnia.",
+    "cultleader-pithag": "Jeżeli Jędza przemieni złego gracza w Przywódcę Sekty, nie może on zmienić się w dobrego w wyniku swojej umiejętności.",
+    "damsel-pithag": "Jeżeli Jędza stworzy Damulkę, Bajarz wybiera, który gracz nią będzie.",
+    "damsel-spy": "Jeżeli Szpieg jest (lub był) w grze, Damulka jest zatruta.",
+    "damsel-widow": "Jeżeli Wdowa jest (lub była) w grze, Damulka jest zatruta.",
+    "drunk-mathematician": "Matematyk może dowiedzieć się, czy umiejętność Pijaka wygenerowała fałszywe informacje, albo zadziałała nieprawidłowo.",
+    "engineer-legion": "Jeżeli zostanie stworzony Legion, wszyscy źli gracze stają się Legionem. Jeżeli Legion jest w grze, Inżynier dowiaduje się o tym i nie ma swojej umiejętności.",
+    "engineer-summoner": "Jeżeli żywy Przyzywacz zostanie usunięty z gry, Bajarz ma umiejętność Przyzywacza.",
+    "eviltwin-plaguedoctor": "Jeżeli Bajarz ma otrzymać umiejętność Złego Bliźniaka, któryś z graczy staje się Złym Bliźniakiem.",
+    "exorcist-leviathan": "Jeżeli Lewiatan nominuje i doprowadzi do egzekucji gracza wybranego przez Egzorcystę, dobro wygrywa.",
+    "exorcist-riot": "Jeżeli Zadyma nominuje i podda egzekucji gracza wybranego przez Egzorcystę, dobro wygrywa.",
+    "exorcist-yaggababble": "Jeżeli Egzorcysta wybrał Yaggababble, Yaggababble nie zabija tej nocy.",
+    "fanggu-scarletwoman": "Jeśli w grze byłyby dwa Demony, z których jeden był Kochanicą diabła, Kochanica diabła pozostaje Kochanicą diabła.",
+    "farmer-leviathan": "Każdej nocy* Lewiatan wybiera żywego dobrego gracza (innego niż poprzedniej nocy): wybrany Farmer używa swojej umiejętności, ale nie umiera.",
+    "farmer-riot": "Każdej nocy* Zadyma wybiera żywego dobrego gracza (innego niż poprzedniej nocy): wybrany Farmer używa swojej umiejętności, ale nie umiera.",
+    "fearmonger-plaguedoctor": "Jeśli Bajarz ma zdobyć umiejętność Siewcy Strachu, zamiast tego otrzymuje ją Sługus i dowiaduje się o tym.",
+    "fearmonger-vizier": "Wezyr budzi się wraz z Siewcą Strachu, dowiaduje się, który gracz został wybrany, ale nie może poddać tego gracza natychmiastowej egzekucji.",
+    "goblin-plaguedoctor": "Jeśli Bajarz ma zdobyć umiejętność Goblina, zamiast tego otrzymuje ją Sługus i dowiaduje się o tym.",
+    "godfather-heretic": "Tylko 1 przeklęta postać może być w grze.",
+    "goon-pithag": "Jeżeli Jędza przemieni złego gracza w Zbira, nie może on zmienić się w dobrego w wyniku swojej umiejętności.",
+    "grandmother-leviathan": "Jeśli Lewiatan jest w grze i Wnuczek umrze przez egzekucję, zło wygrywa.",
+    "grandmother-riot": "Jeśli Zadyma jest w grze, a Wnuczek umrze przez egzekucję, zło wygrywa.",
+    "hatter-legion": "Jeżeli zostanie stworzony Legion, wszyscy źli gracze stają się Legionem. Jeżeli Legion jest w grze, Kapelusznik nie ma umiejętności.",
+    "hatter-leviathan": "Lewiatan nie może dołączyć do gry po 5 dniu.",
+    "hatter-lilmonsta": "Jeżeli Kapelusznik umrze, a Demon wybierze Potforka, to wybiera także Sługusa, którym się staje.",
+    "hatter-summoner": "Jeżeli Przyzywacz stworzy drugiego żyjącego Demona, śmierci tej nocy są arbitralne.",
+    "heretic-lleech": "Tylko 1 przeklęta postać może być w grze.",
+    "heretic-pithag": "Tylko 1 przeklęta postać może być w grze.",
+    "heretic-spy": "Tylko 1 przeklęta postać może być w grze.",
+    "heretic-widow": "Tylko 1 przeklęta postać może być w grze.",
+    "huntsman-marionette": "Jeżeli Marionetka myśli, że jest Łowczym, to Damulka została dodana podczas przygotowywania gry.",
+    "innkeeper-leviathan": "Jeżeli Lewiatan nominuje i doprowadzi do egzekucji postaci chronionej przez Karczmarza, dobro zwycięża.",
+    "innkeeper-riot": "Jeżeli Zadyma nominuje i podda egzekucji postać chronioną przez Karczmarza, dobro wygrywa.",
+    "investigator-vizier": "Bajarz nie ogłasza, że Wezyr jest w grze.",
+    "kazali-marionette": "Jeżeli Marionetka miałaby być w grze, to wchodzi do gry po Demonie i musi zaczynać grę jako jego sąsiad.",
+    "kazali-summoner": "Jeżeli Przyzywacz stworzy drugiego żyjącego Demona, śmierci tej nocy są arbitralne.",
+    "king-leviathan": "Jeżeli Lewiatan jest w grze i co najmniej jeden gracz jest martwy, Król dowiaduje się o jednej żywej postaci każdej nocy.",
+    "king-riot": "Jeżeli Zadyma jest w grze i co najmniej jeden gracz jest martwy, Król dowiaduje się o jednej żywej postaci każdej nocy.",
+    "legion-magician": "Magik budzi się z Legionem i może pokazywać się jako zły. Legion wie, że Magik jest w grze, ale nie wie, który to gracz.",
+    "legion-minstrel": "Jeżeli Legion zginął w wyniku egzekucji to Legion zachowuje swoją umiejętność, ale Minstrel może dowiedzieć się, że jest Legionem.",
+    "legion-politician": "Polityk może pokazać się Legionowi jako zły.",
+    "legion-preacher": "Jeżeli Kaznodzieja wybierze Legion, Legion zachowuje swoją umiejętność, ale Kaznodzieja może dowiedzieć się, że jest Legionem.",
+    "legion-summoner": "Jeżeli Legion został przyzwany, wszyscy źli gracze stają się Legionem.",
+    "legion-zealot": "Zelota może pokazać się Legionowi jako zły.",
+    "leviathan-mayor": "Jeżeli Lewiatan i Burmistrz są żywi 5-tego dnia i nie nastąpi wtedy egzekucja, dobro wygrywa.",
+    "leviathan-monk": "Jeżeli Lewiatan nominuje i doprowadzi do egzekucji gracza chronionego przez Mnicha, dobro wygrywa.",
+    "leviathan-pithag": "Lewiatan nie może wejść do gry po 5 dniu.",
+    "leviathan-ravenkeeper": "Każdej nocy* Lewiatan wybiera żywego gracza (innego niż poprzednich nocy): wybrany Hodowca kruków używa swojej umiejętności, ale nie umiera.",
+    "leviathan-sage": "Każdej nocy* Lewiatan wybiera żywego gracza (innego niż poprzednich nocy): wybrany Mędrzec używa swojej umiejętności, ale nie umiera.",
+    "leviathan-soldier": "Jeżeli Lewiatan nominuje i doprowadzi do egzekucji Żołnierza, dobro wygrywa.",
+    "lilmonsta-magician": "Jeżeli Magik żyje, Bajarz wybiera, który ze Sługusów opiekuje się Potforkiem.",
+    "lilmonsta-marionette": "Jeżeli Marionetka miałaby być w grze, to wchodzi do gry po Demonie i musi zacząć grę jako jego sąsiad.",
+    "lilmonsta-poppygrower": "Jeżeli Potforek i Siewca Maku żyją, Sługusi budzą się pojedynczo, aż któryś z nich zdecyduje się opiekować Potforkiem.",
+    "lilmonsta-psychopath": "Jeżeli Psychopata opiekuje się Potforkiem, to umiera od egzekucji.",
+    "lilmonsta-scarletwoman": "Jeżeli Potforek umrze przy 5 lub ponad 5 żywych graczach, Kochanica diabła opiekuje się Potforkiem do końca gry.",
+    "lilmonsta-vizier": "Jeżeli Wezyr opiekuje się Potforkiem, to umiera od egzekucji.",
+    "lleech-mastermind": "Jeżeli Geniusz Zła żyje, a żywiciel Pijawy zginie w wyniku egzekucji, Pijawa przeżywa, ale traci swoją umiejętność.",
+    "lleech-slayer": "Jeżeli Pogromca strzeli w żywiciela Pijawy, żywiciel umiera.",
+    "lordoftyphon-summoner": "Jeżeli Tyfaon zostaje przyzwany, musi sąsiadować ze Sługusem i jego drugi sąsiad staje się złym Sługusem.",
+    "lunatic-mathematician": "Matematyk może dowiedzieć się, że Szaleniec wybrał innego gracza niż ten, którego zaatakował Demon.",
+    "magician-marionette": "Jeżeli Magik żyje, to Demon nie wie, który z jego sąsiadów jest Marionetką.",
+    "magician-spy": "Kiedy Szpieg podgląda Grymuar, żetony Demona i Magika należy usunąć.",
+    "magician-vizier": "Jeżeli Wezyr jest w grze, Magik nie ma umiejętności, ale jest odporny na umiejętność Wezyra.",
+    "magician-widow": "Gdy Wdowa podgląda Grymuar, żetony Demona i Magika należy usunąć.",
+    "magician-wraith": "Po każdej egzekucji, żywy Magik może publicznie zgadnąć, który żywy gracz jest Upiorem. Jeżeli zgadł poprawnie, Demon musi wybrać Upiora tej nocy.",
+    "marionette-mathematician": "Matematyk może dowiedzieć się, czy umiejętność Marionetki wygenerowała fałszywe informacje, albo zadziałała nieprawidłowo.",
+    "marionette-plaguedoctor": "Jeżeli Bajarz miałby otrzymać umiejętność Marionetki, jeden z dobrych sąsiadów Demona staje się Marionetką.",
+    "marionette-summoner": "Jeżeli Marionetka miałaby być w grze, wchodzi do gry po Demonie i musi zacząć grę jako jego sąsiad.",
+    "mastermind-vigormortis": "Geniusz Zła, który posiada swoją umiejętność, zachowuje ją, gdy Vigormortis ginie.",
+    "mayor-riot": "Burmistrz może zdecydować o przerwaniu zadymy. Jeżeli zrobi to przy jednej żywej Zadymie, dobro wygrywa. W innym przypadku wygrywa zło.",
+    "monk-riot": "Jeżeli Zadyma nominuje i doprowadzi do egzekucji gracza chronionego przez Mnicha, dobro wygrywa.",
+    "ogre-pithag": "Jeżeli Jędza zamieni złego gracza w Ogra, to nie może on zmienić się w dobrego przy pomocy swojej umiejętności.",
+    "ogre-recluse": "Jeżeli Odludek pokazał się Ogrowi jako zły, Ogr dowiaduje się, że jest zły.",
+    "ogre-spy": "Szpieg pokazuje się Ogrowi jako zły.",
+    "pithag-politician": "Jeżeli Jędza zamieni złego gracza w Polityka, to nie może on zmienić się w dobrego przy pomocy swojej umiejętności.",
+    "pithag-summoner": "Jeżeli Przyzywacz stworzy drugiego żyjącego Demona, Bajarz wybiera, kto ginie tej nocy.",
+    "pithag-villageidiot": "Jeżeli są wolne żetony, to Jędza może stworzyć kolejnego Wioskowego głupka. Jeżeli tak się stało, to pijany Wioskowy głupek może się zmienić.",
+    "plaguedoctor-scarletwoman": "Jeżeli Bajarz miałby dostać umiejętność Kochanicy Diabła, otrzymuje ją jeden ze Sługusów i się o tym dowiaduje.",
+    "plaguedoctor-spy": "Jeżeli Bajarz miałby dostać umiejętność Szpiega, to otrzymuje ją jeden ze Sługusów i się o tym dowiaduje.",
+    "plaguedoctor-wraith": "Jeżeli Bajarz miałby dostać umiejętność Upiora, otrzymuje ją jeden ze Sługusów i dowiaduje się o tym.",
+    "politician-vizier": "Polityk może się pokazać jako zły dla Wezyra.",
+    "poppygrower-spy": "Jeżeli Siewca maku ma swoją umiejętność, Szpieg nie dostaje wglądu do Grymuaru.",
+    "poppygrower-summoner": "Jeżeli Siewca Maku żyje 3 nocy, Przyzywacz wybiera Demona, ale nie gracza który się nim staje.",
+    "poppygrower-widow": "Jeżeli Siewca Maku ma swoją umiejętność, Wdowa nie zagląda do Grymuaru.",
+    "preacher-summoner": "Jeżeli żywy Przyzywacz nie posiada umiejętności, Bajarz posiada umiejętność Przyzywacza.",
+    "preacher-vizier": "Jeżeli Wezyr utraci swoją umiejętność, dowiaduje się o tym i nie może zginąć w ciągu dnia.",
+    "pukka-summoner": "Przyzywacz może przyzwać Pukkę 2 nocy, a nie 3-ciej.",
+    "ravenkeeper-riot": "Każdej nocy* Zadyma wybiera dobrego gracza (innego niż poprzednich nocy): wybrany Hodowca kruków używa swojej umiejętności, ale nie umiera.",
+    "recluse-sage": "Odludek może pokazać się Mędrcowi jako Demon.",
+    "riot-sage": "Każdej nocy* Zadyma wybiera dobrego gracza (innego niż poprzednich nocy): wybrany Mędrzec używa swojej umiejętności, ale nie umiera.",
+    "riot-soldier": "Jeżeli Zadyma nominuje i doprowadzi do egzekucji Żołnierza, dobro wygrywa.",
+    "summoner-zombuul": "Jeżeli Przyzywacz przyzwie martwego gracza jako Zombuula, Zombuul już \"raz umarł\".",
+    "vizier-zealot": "Zelota może pokazać się jako zły dla Wezyra."
+  },
+  "reminders": {
+    "2nd": "2-gi",
+    "3attacks": "3 Ataki",
+    "3votes": "3 Głosy",
+    "abnormal": "Niepoprawne działanie",
+    "abouttodie": "Niebawem zginie",
+    "actstwice": "Działa dwa razy",
+    "aligned": "Połączony",
+    "alive": "Żywy",
+    "amigo": "Amigo",
+    "cannotdie": "Nie może umrzeć",
+    "chosen": "Wybrany",
+    "claimed": "Twierdzi, że jest",
+    "correct": "Poprawnie",
+    "cursed": "Przeklęty",
+    "day1": "Dzień 1",
+    "day2": "Dzień 2",
+    "day3": "Dzień 3",
+    "day4": "Dzień 4",
+    "day5": "Dzień 5",
+    "dead": "Martwy",
+    "demonnotvoted": "Demon nie głosował",
+    "demonvoted": "Demon głosował",
+    "diedtoday": "Dzisiaj zginął",
+    "doesntkill": "Nie zabija",
+    "drunk": "Pijak",
+    "drunk1": "Pijany 1",
+    "drunk2": "Pijany 2",
+    "drunk3": "Pijany 3",
+    "everyoneisdrunk": "Wszyscy są pijani",
+    "evil": "Zły",
+    "evilwakes": "Zło się budzi",
+    "falseinfo": "Fałszywe informacje",
+    "fauxpaw": "Faux Paw",
+    "fear": "Zastraszony",
+    "finalnightnoattack": "Ostatnia noc: brak ataku",
+    "friend": "Przyjaciel",
+    "good": "Dobry",
+    "goodplayerexecuted": "Dobry gracz został stracony",
+    "grandchild": "Wnuczek",
+    "haircutstonight": "Strzyżenie tej nocy",
+    "hasability": "Ma umiejętność",
+    "isthealchemist": "Jest Alchemikiem",
+    "istheapprentice": "Jest Czeladnikiem",
+    "isthedemon": "Jest Demonem",
+    "isthedrunk": "Jest Pijakiem",
+    "isthemarionette": "Jest Marionetką",
+    "isthephilosopher": "Jest Filozofem",
+    "know": "Znany",
+    "lunch": "Kolacja",
+    "mad": "Obsesja",
+    "master": "Jaśnie pan",
+    "maynotnominate": "Nie może nominować",
+    "minion": "Sługus",
+    "minionnominated": "Sługus nominował",
+    "minionsnotnominated": "Sługusi nie nominowali",
+    "negativevote": "Ujemny głos",
+    "night1": "Noc 1",
+    "night2": "Noc 2",
+    "night3": "Noc 3",
+    "noability": "Brak umiejętności",
+    "nominateevil": "Nominuj złego",
+    "nominategood": "Nominuj dobrego",
+    "once": "Zmieniony",
+    "outsider": "Outsider",
+    "poisoned": "Zatruty",
+    "protected": "Chroniony",
+    "redherring": "Podpucha",
+    "registerfalsely": "Pokazał się Niepoprawnie?",
+    "safe": "Bezpieczny",
+    "soberhealthy": "Trzeźwy i Zdrowy",
+    "somethingbad": "Coś złego",
+    "stormcaught": "Rażony Piorunem",
+    "storytellerability": "Umiejętność Bajarza",
+    "survivesexecution": "Przeżywa egzekucje",
+    "teapartytonight": "Czas na herbatkę",
+    "townsfolk": "Mieszczanin",
+    "turnsevil": "Staje się Zły",
+    "twin": "Bliźniak",
+    "visitor": "Odwiedzający",
+    "whoopsie": "Ups",
+    "wrong": "Błędny"
+  },
+  "roles": {
+    "acrobat": {
+      "ability": "Każdej nocy* wybierz gracza: jeżeli jest lub stanie się pijany lub zatruty tej nocy, umierasz.",
+      "name": "Akrobata",
+      "other": "Akrobata wybiera gracza. :reminder:"
+    },
+    "alchemist": {
+      "first": "Pokaż kartę *JESTEŚ* i żeton postaci Sługusa.",
+      "flavor": "Odwiedź wnętrze Ziemi. Poprzez oczyszczenie odnajdziesz ukryty kamień. Ponad złotem leży czerwień. Kether w Malkuth.",
+      "name": "Alchemik"
+    },
+    "alhadikhia": {
+      "flavor": "Alsukut min dhahab.",
+      "name": "Al-Hadikhia"
+    },
+    "alsaahir": {
+      "name": "Alsaahir"
+    },
+    "amnesiac": {
+      "ability": "Nie znasz swojej umiejętności. Każdego dnia, prywatnie zgadnij ją: dowiadujesz się, jak blisko jesteś.",
+      "first": "Jeżeli trzeba, odpal umiejętność Sklerotyka.",
+      "flavor": "Czekaj. Co. Kto? Ach, dobrze. Czekaj. Co?",
+      "name": "Sklerotyk",
+      "other": "Jeżeli trzeba, odpal umiejętność Sklerotyka."
+    },
+    "angel": {
+      "name": "Anioł"
+    },
+    "apprentice": {
+      "flavor": "Przez lata podróżowałem i zgłębiałem tajniki Sztuki. Której sztuki, pytasz? Prostego ludu. Nie ma się czym martwić. Jeszcze.",
+      "name": "Czeladnik"
+    },
+    "artist": {
+      "ability": "Raz na grę, podczas dnia, prywatnie zapytaj Bajarza dowolne tak/nie pytanie.",
+      "name": "Artysta"
+    },
+    "assassin": {
+      "flavor": "...",
+      "name": "Skrytobójca"
+    },
+    "atheist": {
+      "name": "Ateista"
+    },
+    "balloonist": {
+      "ability": "Każdej nocy poznajesz gracza o innym typie postaci niż poprzedniej nocy. [+0 lub +1 Outsider]",
+      "first": "Pokaż dowolnego gracza. :reminder:",
+      "flavor": "Więcej ciepła! Wyżej! Wyżej! Più alto! Achhh... wszystko jest takie piękne z tej wysokości, prawda? Widzisz dzieci łowiące ryby w rzece, pod wierzbą? Widzisz jak promienie słońca odbijają się od wsporników cyrkowego namiotu? A to co? Starzec, sam, leży w winnicy, zemdlał? Mniej ciepła! Niżej! Niżej! Vai più in basso!",
+      "name": "Baloniarz",
+      "other": "Pokaż gracza o innym typie postaci niż poprzednio. :reminder:"
+    },
+    "banshee": {
+      "name": "Banshee",
+      "other": "Jeżeli Banshee została zabita tej nocy przez Demona to ogłoś wszystkim graczom, że Banshee zginęła. :reminder:"
+    },
+    "barber": {
+      "name": "Balwierz"
+    },
+    "barista": {
+      "name": "Barista"
+    },
+    "baron": {
+      "ability": "W grze są dodatkowi Outsiderzy. [+2 Outsiderów]",
+      "flavor": "To miasto zeszło na psy, może nie? Tania siła robocza z zagranicy... no właśnie. Do kopalni z nimi. Odrobina ciężkiej pracy nikomu jeszcze nie zaszkodziła, a jak się jakiemuś pętakowi nie podoba, to może dostać w ucho. Czysty interes, nieprawdaż?",
+      "name": "Baron"
+    },
+    "beggar": {
+      "name": "Żebrak"
+    },
+    "bigwig": {
+      "ability": "Każdy nominowany wybiera gracza: do momentu głosowania tylko on może mówić i ma obsesję, że nominowany jest dobry, inaczej może umrzeć.",
+      "flavor": "Próżność pyta: „Czy to popularne?” Tchórzostwo pyta: „Czy to bezpieczne?” Sumienie pyta: „Czy to słuszne?” Kto z nas zapyta: „Czy to prawda?”",
+      "name": "Mecenas"
+    },
+    "bishop": {
+      "name": "Biskup"
+    },
+    "boffin": {
+      "ability": "Demon (nawet jeśli jest pijany lub zatruty) posiada umiejętność dobrej, nie będącej w grze postaci. Oboje wiecie jaką.",
+      "name": "Laborant"
+    },
+    "bonecollector": {
+      "name": "Kolekcjoner Kości"
+    },
+    "bountyhunter": {
+      "name": "Łowca Nagród"
+    },
+    "buddhist": {
+      "name": "Buddysta"
+    },
+    "bureaucrat": {
+      "name": "Biurokrata"
+    },
+    "butcher": {
+      "name": "Rzeźnik"
+    },
+    "butler": {
+      "name": "Lokaj"
+    },
+    "cannibal": {
+      "name": "Kanibal"
+    },
+    "cerenovus": {
+      "name": "Cerenovus"
+    },
+    "chambermaid": {
+      "name": "Pokojówka"
+    },
+    "chef": {
+      "ability": "Zaczynasz grę wiedząc, ile par złych graczy siedzi obok siebie.",
+      "first": "Pokaż palcem.",
+      "flavor": "Rezerwacje tej nocy wydają się kuriozalne. Nigdy wcześniej pani Mayweather nie pokazywała się z tym nicponiem z Hudson Lane. Jednak dzisiaj zarezerwowali stolik dla dwojga. Dziwne.",
+      "name": "Kucharz"
+    },
+    "choirboy": {
+      "name": "Chórzysta"
+    },
+    "clockmaker": {
+      "name": "Zegarmistrz"
+    },
+    "courtier": {
+      "ability": "Raz na grę, w nocy, wybierz postać: jest ona pijana przez 3 dni i 3 noce.",
+      "name": "Dworzanin"
+    },
+    "cultleader": {
+      "ability": "Każdej nocy zmieniasz swoją przynależność na przynależność jednego ze swoich żywych sąsiadów. Jeżeli wszyscy dobrzy gracze przyłączą się do twojej sekty, twoja drużyna wygrywa.",
+      "first": "Przywódca Sekty może zmienić swoją przynależność. Jeżeli tak się stanie, pokaż kartę *JESTEŚ* i kciukiem w górę/w dół nową przynależność.",
+      "flavor": "Myśląc, że są mędrcami, stali się głupcami.",
+      "name": "Przywódca Sekty",
+      "other": "Przywódca Sekty może zmienić swoją przynależność. Jeżeli tak się stanie, pokaż kartę *JESTEŚ* i kciukiem w górę/w dół nową przynależność."
+    },
+    "damsel": {
+      "ability": "Wszyscy Sługusi wiedzą, że Damulka jest w grze. Jeżeli Sługus publicznie zgadnie, kim jesteś (raz), twoja drużyna przegrywa.",
+      "first": "Jeżeli Damulka została wybrana przez Łowczego, pokaż jej kartę *JESTEŚ* i jej nowy żeton postaci.",
+      "flavor": "Tylko nie dotykaj włosów, skarbie.",
+      "name": "Damulka",
+      "other": "Jeżeli Damulka została wybrana przez Łowczego, pokaż jej kartę *JESTEŚ* i jej nowy żeton postaci."
+    },
+    "dawn": {
+      "name": "Świt"
+    },
+    "demoninfo": {
+      "first": "Jeżeli w grze jest 7 lub więcej graczy, obudź Demona: Pokaż kartę *TO SĄ TWOI SŁUGUSI*. Wskaż każdego Sługusa. Pokaż kartę *POSTACIE, KTÓRYCH NIE MA W GRZE*. Pokaż 3 żetony dobrych postaci, których nie ma w grze.",
+      "name": "Informacje dla Demona"
+    },
+    "deviant": {
+      "name": "Dewiant"
+    },
+    "devilsadvocate": {
+      "flavor": "Mój klient, jeśli sprzeciw zostanie oddalony, utrzymuje niewinność z mocy faktu, iż oskarżenie nie dochowało postanowień statutu 27.B — dotyczącego niepoprawnej lub wprowadzającej w błąd koniugacji czasownika. Fakt, że dziewięciu przysięgłych zmarło zeszłej nocy, stanowi jedynie prima facie, co — jak ustanowił precedens w sprawie Wills przeciwko Thule — jest dodatkową podstawą do uniewinnienia.",
+      "name": "Adwokat Diabła"
+    },
+    "djinn": {
+      "name": "Dżinn"
+    },
+    "doomsayer": {
+      "name": "Wieszcz Zagłady"
+    },
+    "drunk": {
+      "ability": "Nie wiesz, że jesteś Pijakiem. Myślisz, że jesteś Mieszczaninem, ale nim nie jesteś.",
+      "flavor": "Ja pijam tylko *hep* dla towarzystwa, moja droga. Przyznam, że jestem *beek* bardzo towarzyski.",
+      "name": "Pijak"
+    },
+    "duchess": {
+      "other": "Obudź pojedynczo każdego gracza oznaczonego *ODWIEDZAJĄCY* albo *FAŁSZYWE INFORMACJE*. Pokaż im żeton Księżnej i ilość palców (1,2,3) równą liczbie złych graczy oznaczonych \"ODWIEDZAJĄCY\" albo, gdy budzisz gracza oznaczonego \"FAŁSZYWE INFORMACJE\", pokaż mu dowolną liczbę inną niż liczba graczy oznaczonych jako \"ODWIEDZAJĄCY\"."
+    },
+    "dusk": {
+      "name": "Zmierzch"
+    },
+    "empath": {
+      "ability": "Każdej nocy dowiadujesz się, ilu z twoich żyjących sąsiadów jest złych.",
+      "first": "Pokaż palcem.",
+      "flavor": "Aż mnie ciarki przeszły. Coś tu nie gra. Czuję to.",
+      "name": "Empata",
+      "other": "Pokaż palcem."
+    },
+    "engineer": {
+      "name": "Inżynier"
+    },
+    "eviltwin": {
+      "name": "Zły Bliźniak"
+    },
+    "exorcist": {
+      "flavor": "Wypędzamy was, wszelkiego ducha nieczystego, wszelką moc szatańską, każdy napór piekielnego przeciwnika, każdy legion, każdą diabelską sektę i zgromadzenie, w imię i mocą Pana naszego, Jezusa Chrystusa. Rozkazujemy wam, odejdźcie i uchodźcie daleko od Kościoła Bożego, od dusz stworzonych przez Boga na Jego obraz i odkupionych drogocenną krwią Boskiego Baranka.",
+      "name": "Egzorcysta"
+    },
+    "fanggu": {
+      "ability": "Każdej nocy* wybierz gracza: umiera. Pierwszy Outsider, którego tak zabijesz, staje się złym Fang Gu, a ty umierasz zamiast niego. [+1 Outsider]",
+      "name": "Fang Gu",
+      "other": "Fang Gu wybiera gracza. :reminder: Jeżeli wybrał Outsidera (tylko raz): Zamień żeton Outsidera na dodatkowy żeton Fang Gu. Uśpij Fang Gu i obudź cel. Pokaż kartę *JESTEŚ* i żeton Fang Gu i kciuk w dół. :reminder:"
+    },
+    "farmer": {
+      "name": "Rolnik"
+    },
+    "fearmonger": {
+      "name": "Siewca Strachu"
+    },
+    "fiddler": {
+      "name": "Skrzypek"
+    },
+    "fisherman": {
+      "name": "Rybak"
+    },
+    "flowergirl": {
+      "name": "Kwiaciarka"
+    },
+    "fool": {
+      "name": "Błazen"
+    },
+    "fortuneteller": {
+      "ability": "Każdej nocy wybierz 2 graczy: dowiadujesz się, czy któryś z nich jest Demonem. Jeden z dobrych graczy pokazuje ci się jako Demon.",
+      "first": "Wróżka wybiera 2 graczy. Przytaknij, jeśli któryś z nich jest Demonem (albo *PODPUCHĄ*).",
+      "flavor": "Wyczuwam w twej duszy wielkie zło! Ale... to mogą być po prostu twoje perfumy. Jestem uczulona na czarny bez.",
+      "name": "Wróżka",
+      "other": "Wróżka wybiera 2 graczy. Przytaknij, jeśli któryś z nich jest Demonem (albo *PODPUCHĄ*)."
+    },
+    "gambler": {
+      "ability": "Każdej nocy*, wybierz gracza i odgadnij jego postać: jeżeli źle odgadniesz, umierasz.",
+      "name": "Hazardzista"
+    },
+    "gangster": {
+      "ability": "Raz dziennie, możesz zdecydować się na zabicie żywego sąsiada, jeżeli twój drugi żywy sąsiad się zgodzi.",
+      "name": "Gangster"
+    },
+    "gardener": {
+      "name": "Ogrodnik"
+    },
+    "general": {
+      "name": "Generał"
+    },
+    "goblin": {
+      "name": "Goblin"
+    },
+    "godfather": {
+      "ability": "Zaczynasz grę wiedząc, którzy Outsiderzy są w grze. Jeżeli jeden umarł za dnia, wybierz gracza tej nocy: umiera. [-1 albo +1 Outsider]",
+      "first": "Pokaż żetony postaci wszystkich Outsiderów, którzy są w grze.",
+      "name": "Ojciec Chrzestny",
+      "other": "Jeżeli za dnia umarł Outsider, Ojciec chrzestny wybiera gracza. :reminder:"
+    },
+    "godofug": {
+      "flavor": "Błogosławione są moje dzieci, albowiem widzą piękno w prostych rzeczach.",
+      "name": "Bóg Ug"
+    },
+    "golem": {
+      "name": "Golem"
+    },
+    "goon": {
+      "ability": "Każdej nocy pierwszy gracz, który wybierze cię w wyniku swojej umiejętności jest pijany do zmierzchu. Przechodzisz na jego stronę.",
+      "name": "Zbir"
+    },
+    "gossip": {
+      "name": "Plotkara"
+    },
+    "grandmother": {
+      "name": "Babcia"
+    },
+    "gunslinger": {
+      "name": "Rewolwerowiec"
+    },
+    "harlot": {
+      "name": "Nierządnica"
+    },
+    "harpy": {
+      "name": "Harpia"
+    },
+    "hatter": {
+      "ability": "Jeżeli umarłeś dzisiaj albo tej nocy, Sługusi i Demon mogą wybrać sobie nowe postacie Sługusów i Demona.",
+      "flavor": "\"Ja... ja naprawdę w tej chwili nie bardzo wiem, kim jestem, proszę pana. Mogłabym powiedzieć, kim byłam dziś rano, ale od tego czasu musiałam się już zmienić wiele razy.\" - Lewis Carroll, \"Alicja w Krainie Czarów\"",
+      "name": "Kapelusznik",
+      "other": "Jeżeli Kapelusznik umarł tego dnia lub tej nocy, obudź Sługusów i Demona, pozwól im wybrać nowe postacie (Sługusów i/lub Demona)."
+    },
+    "hellslibrarian": {
+      "ability": "Coś złego może się przydarzyć komuś, kto rozmawia po tym, jak Bajarz poprosił o ciszę.",
+      "flavor": "Ćśśś. Proszę być cicho. Lepiej nie przeszkadzać Bibliotekarzowi. Słyszałem, że to niezły piekielnik.",
+      "name": "Piekielny Bibliotekarz"
+    },
+    "heretic": {
+      "name": "Heretyk"
+    },
+    "hermit": {
+      "ability": "Posiadasz umiejętności wszystkich Outsiderów. [-0 albo -1 Outsider]",
+      "name": "Pustelnik"
+    },
+    "highpriestess": {
+      "ability": "Każdej nocy dowiadujesz się, z którym z graczy, według Bajarza, najbardziej warto porozmawiać.",
+      "first": "Wskaż gracza.",
+      "flavor": "Jest życie za osobowością, która używa osobowości jako maski. Są momenty, gdy życie zdejmuje maskę i głębia odpowiada głębi.",
+      "name": "Arcykapłanka",
+      "other": "Wskaż gracza."
+    },
+    "hindu": {
+      "flavor": "चत्वारो मृत्युमध्ये पतन्ति, चत्वारो यात्री पुनरुद्गताः। चत्वारो धर्मे स्थितचित्तवृत्तेः, चत्वार एषां न पुनः क्षयः॥"
+    },
+    "huntsman": {
+      "ability": "Raz na grę, w nocy, wybierz żywego gracza: jeśli wybrałeś Damulkę, staje się Mieszczaninem, którego nie ma w grze. [+Damulka]",
+      "first": "Łowczy może wybrać gracza. :reminder: Jeżeli wybrany gracz jest Damulką: Uśpij Łowczego. Obudź Damulkę, pokaż kartę *JESTEŚ* i żeton nowej postaci.",
+      "flavor": "Moja chatka jest ciepła i solidna. Siekiera leży koło drzwi, buty schną przy palenisku, potrawka z łosia bulgocze... Hej! Krzyk odbija się echem w dolinie! Deszcz i błoto i chłód, chłodny wiatr maskuje zapach wilków, ale ja znam ścieżkę i nie zwalniam tempa. Nadchodzę.",
+      "name": "Łowczy",
+      "other": "Łowczy może wybrać gracza. :reminder: Jeżeli wybrany gracz jest Damulką: Uśpij Łowczego. Obudź Damulkę, pokaż kartę *JESTEŚ* i żeton nowej postaci."
+    },
+    "imp": {
+      "ability": "Każdej nocy* wybierz gracza: umiera. Jeżeli zabijesz w ten sposób siebie, Sługus staje się Chochlikiem.",
+      "flavor": "Musimy zachować trzeźwość umysłu i gotowość oręża. Zło kroczy między nami i nie zatrzyma się przed niczym aby zniszczyć dobrych, prostych ludzi, sprowadzając zagładę na nasze wspaniałe miasto. Nie ufajcie nikomu. Ale, jeśli zaufać komuś musicie, zaufajcie mi.",
+      "name": "Chochlik",
+      "other": "Chochlik wybiera gracza. :reminder: Jeżeli Chochlik wybrał siebie: Zamień żeton żyjącego Sługusa na jeden zapasowy żeton Chochlika. Uśpij dotychczasowego Chochlika. Obudź nowego. Pokaż kartę *JESTEŚ* i żeton Chochlika."
+    },
+    "innkeeper": {
+      "ability": "Każdej nocy* wybierz 2 graczy: nie mogą umrzeć tej nocy, ale jeden z nich jest pijany do zmierzchu.",
+      "name": "Karczmarz"
+    },
+    "investigator": {
+      "ability": "Zaczynasz grę wiedząc, że 1 z 2 graczy jest konkretnym Sługusem.",
+      "first": "Pokaż żeton Sługusa. Wskaż na obu graczy oznaczonych przypominajkami *SŁUGUS* i *PODPUCHA*.",
+      "flavor": "To piękna noc na spacer, nieprawdaż, panie Morozov? Czy może jednak...BARONIE Morozov?",
+      "name": "Śledczy"
+    },
+    "judge": {
+      "flavor": "Uznaję oskarżonego za winnego zbrodni morderstwa, oszustwa, podpalenia, kradzieży, podszywania się pod funkcjonariusza prawa, wykonywania praktyki lekarskiej bez uprawnień, zniesławienia, królobójstwa oraz zaśmiecania.",
+      "name": "Sędzia"
+    },
+    "juggler": {
+      "name": "Żongler"
+    },
+    "kazali": {
+      "ability": "Każdej nocy* wybierz gracza: umiera. [Wybierasz, którzy gracze zostają jakimi Sługusami. -? do +? Outsiderów]",
+      "flavor": "Gon(z)a7les6. Uwa$aj. Mech4niz4cj4 odwr0cona. B7Edy w 5y5tem1e. Reko{7}figur4cja.",
+      "name": "Kazali"
+    },
+    "king": {
+      "name": "Król"
+    },
+    "klutz": {
+      "flavor": "Ups.",
+      "name": "Fajtłapa"
+    },
+    "knight": {
+      "name": "Rycerz"
+    },
+    "legion": {
+      "ability": "Każdej nocy jakiś gracz może zginąć. Egzekucje nie dochodzą do skutku, jeżeli tylko zło głosowało. Pokazujesz się także jako Sługus. [większość graczy jest Legionem]",
+      "name": "Legion"
+    },
+    "leviathan": {
+      "ability": "Jeżeli więcej niż 1 dobry gracz umarł w wyniku egzekucji, zło wygrywa. Wszyscy gracze wiedzą, że jesteś w grze. Po 5-tym dniu zło wygrywa.",
+      "first": "Ogłoś, że \"Lewiatan jest w grze\". Oznacz Lewiatana przypominajką *DZIEŃ 1*. :reminder:",
+      "flavor": "Do ostatka zmagam się z tobą. Z samego serca piekieł godzę w ciebie. W imię nienawiści plwam na ciebie ostatnim mym tchnieniem!",
+      "name": "Lewiatan",
+      "other": "Opcjonalnie ogłoś, że \"Lewiatan jest w grze\". Podmień żeton przypominajki. :reminder:"
+    },
+    "librarian": {
+      "ability": "Zaczynasz grę wiedząc, że 1 z 2 graczy jest konkretnym Outsiderem. (Lub że żadnego nie ma w grze.)",
+      "first": "Pokaż żeton Outsidera. Wskaż na obu graczy oznaczonych *OUTSIDER* i *PODPUCHA*.",
+      "flavor": "Oczywiście droga pani, w normalnych okolicznościach mogłaby pani wypożyczyć \"Codex Malificarium - Młot na Czarownice\" z naszych bibliotecznych zasobów. Jednakże, nie wydaje mi się, aby miała pani kartę biblioteczną.",
+      "name": "Bibliotekarz"
+    },
+    "lilmonsta": {
+      "ability": "Każdej nocy Sługusi wybierają, kto opiekuje się Potforkiem i \"jest Demonem\". Każdej nocy* któryś z graczy może umrzeć. [+1 Sługus]",
+      "first": "Obudź wszystkich Sługusów, pozwól im wybrać, kto będzię opiekunką. :reminder:",
+      "flavor": "Krok 1: Bądź uroczy. Krok 2: Władza nad światem. Krok 3: Śniadanko.",
+      "name": "Potforek",
+      "other": "Obudź wszystkich Sługusów, pozwól im wybrać opiekunkę. :reminder: Gracz może umrzeć. :reminder:"
+    },
+    "lleech": {
+      "ability": "Każdej nocy* wybierz gracza: umiera. Gdy zaczynasz grę wybierasz gracza: jest zatruty. Umierasz tylko i wyłącznie, gdy on umiera.",
+      "first": "Pijawa wybiera gracza. :reminder:",
+      "flavor": "Smaczny, smaczny, smaczny, smaczny, smaczny, smaczny, smaczny, smaczny móz... tfu, placek! Smaczny placek. Tak, to miałem na myśli.",
+      "name": "Pijawa",
+      "other": "Pijawa wybiera gracza. :reminder:"
+    },
+    "lordoftyphon": {
+      "ability": "Każdej nocy wybierz gracza: umiera. [Złe postacie siuedzą rzędzie. Ty siedzisz pośrodku. +1 Sługus. -? do +? Outsiderów]",
+      "flavor": "W zaciemnionych i zapomnianych zakątkach kosmosu, gdzie gwiazdy szepczą tajemnice w otchłań, znajduje się prawda tak głęboka, że nawet najlżejszy rzut oka przetrąca zdrowe zmysły śmiertelnikom.",
+      "name": "Tyfaon",
+      "other": "Tyfaon wybiera gracza. :reminder:"
+    },
+    "lunatic": {
+      "name": "Szaleniec"
+    },
+    "lycanthrope": {
+      "ability": "Każdej nocy* wybierz żywego gracza. Jeżeli dobry umiera, a Demon nie zabija tej nocy. Jeden z dobrych graczy pokazuje się jako zły."
+    },
+    "magician": {
+      "name": "Magik"
+    },
+    "marionette": {
+      "name": "Marionetka"
+    },
+    "mastermind": {
+      "name": "Geniusz Zła"
+    },
+    "mathematician": {
+      "flavor": "Każdy spójny formalny system x, w którym można wykonać określoną liczbę podstawowych działań arytmetycznych, jest niezupełny; znaczy się, istnieją stwierdzenia w języku x, których nie da się udowodnić ani obalić w x. Ergo, jesteś pijany.",
+      "name": "Matematyk"
+    },
+    "matron": {
+      "name": "Matrona"
+    },
+    "mayor": {
+      "name": "Burmistrz"
+    },
+    "minioninfo": {
+      "first": "Jeżeli w grze jest 7 lub więcej graczy, obudź Sługusów: Pokaż kartę *TO JEST DEMON*. Wskaż Demona. Pokaż kartę *TO SĄ TWOI SŁUGUSI*. Wskaż innych Sługusów.",
+      "name": "Informacje dla Sługusów"
+    },
+    "minstrel": {
+      "ability": "Gdy Sługus zostaje stracony, wszyscy inni gracze (oprócz Podróżników) są pijani do zmierzchu następnego dnia.",
+      "flavor": "Usłyszę cię, choć nade mną stąpasz lekko... I wszystkie me sny staną się cieplejsze, słodsze... Jeśli tylko nie zapomnisz powiedzieć, że mnie kochasz... Będę spał spokojnie, dopóki nie przyjdziesz do mnie.",
+      "name": "Minstrel"
+    },
+    "monk": {
+      "ability": "Każdej nocy* wybierz gracza (nie siebie): tej nocy jest on chroniony przed działaniem Demona.",
+      "flavor": "Zły to wiatr, co śmiercią dziś powiewa. Chodź, bracie mój, schroń się w murach opactwa, gdy nawałnica huczy. Na słowo moje i na życie własne przysięgam, będziesz bezpieczny.",
+      "name": "Mnich",
+      "other": "Mnich wybiera gracza. :reminder:"
+    },
+    "mutant": {
+      "ability": "Jeżeli masz \"obsesję\", że jesteś Outsiderem, możesz zostać stracony.",
+      "name": "Mutant"
+    },
+    "nightwatchman": {
+      "name": "Nocny Strażnik"
+    },
+    "noble": {
+      "name": "Szlachcic"
+    },
+    "nodashii": {
+      "flavor": "Na grzechy Arnocha, czuję twój obciążający smród. Na przeklęte słońce i jej plugawy legion małych, szyderczych bogów, deprawuję cię. Na błogą noc i ukryte głębiny straszliwego i bezbożnego morza, kończę twoje nędzne życie na tym łez padole.",
+      "name": "No Dashii"
+    },
+    "ogre": {
+      "ability": "Swojej pierwszej nocy wybierz gracza (nie siebie): przechodzisz na jego stronę (nie wiesz, którą) nawet gdy jesteś pijany albo zatruty.",
+      "flavor": "<hark><wyszczerz></hark>",
+      "name": "Ogr"
+    },
+    "ojo": {
+      "ability": "Każdej nocy* wybierz postać: umiera. Jeżeli nie ma jej w grze, to Bajarz wybiera kto umrze.",
+      "flavor": "Jak ognisko w bezksiężycową noc... widzę cię, śmiertelniku.",
+      "name": "Ojo",
+      "other": "Ojo wybiera postać. :reminder: "
+    },
+    "oracle": {
+      "name": "Wyrocznia"
+    },
+    "organgrinder": {
+      "ability": "Wszyscy gracze na czas głosowania zamykają oczy, a jego wynik jest tajny. Każdej nocy wybierz, czy jesteś pijany do zmierzchu.",
+      "first": "Kataryniarz kiwa głową, jeśli chce być pijany, albo potrząsa głową, jeśli chce być trzeźwy. :reminder:",
+      "name": "Kataryniarz",
+      "other": "Kataryniarz kiwa głową, jeśli chce być pijany, albo potrząsa głową, jeśli chce być trzeźwy. :reminder:"
+    },
+    "pacifist": {
+      "flavor": "Nie ufaj nikomu kto ma chęć karać wielką.",
+      "name": "Pacyfista"
+    },
+    "philosopher": {
+      "ability": "Raz na grę, w nocy, wybierz dobrą postać: otrzymujesz jej umiejętność. Jeżeli ta postać jest w grze, jest pijana.",
+      "name": "Filozof"
+    },
+    "pithag": {
+      "flavor": "Czas czarodziejski taniec zawrócić; W kotła wnętrzności truciznę rzucić; Ropucho czarna, co od miesiąca; Pod zimnym głazem skryta śpiąca; Sączyłaś jady, ty na początek; Zaprawisz kotła naszego wrzątek.",
+      "name": "Jędza",
+      "other": "Jędza wybiera gracza i postać. Jeżeli wybranej postaci nie ma w grze: Uśpij Jędzę. Obudź cel. Pokaż kastę *JESTEŚ* i jego nowy żeton postaci."
+    },
+    "po": {
+      "name": "Po"
+    },
+    "poisoner": {
+      "ability": "Każdej nocy wybierz gracza: jest zatruty tej nocy i następnego dnia.",
+      "first": "Truciciel wybiera gracza. :reminder:",
+      "flavor": "Dodaj składnik Alfa do składnika Beta... NIE ZA DUŻO!",
+      "name": "Truciciel",
+      "other": "Truciciel wybiera gracza. :reminder:"
+    },
+    "politician": {
+      "name": "Polityk"
+    },
+    "poppygrower": {
+      "name": "Siewca Maku"
+    },
+    "preacher": {
+      "name": "Kaznodzieja"
+    },
+    "princess": {
+      "name": "Księżniczka"
+    },
+    "professor": {
+      "flavor": "Procedura jest prosta. Zamocuj hydrauliczny konfabulator do zmodyfikowanego wzmacniacza matrycy chi, dodaj 20 ml pseudodorafiny, utrzymuj poziom Z powyżej 20%, a twój mąż będzie cały i zdrów. Teraz potrzebujemy tylko pioruna.",
+      "name": "Profesor"
+    },
+    "psychopath": {
+      "flavor": "Niespodzianka!",
+      "name": "Psychopata"
+    },
+    "pukka": {
+      "name": "Pukka"
+    },
+    "puzzlemaster": {
+      "ability": "1 z graczy jest pijany, nawet po twojej śmierci. Jeżeli zgadniesz (raz), kto to jest, dowiesz się, który gracz jest Demonem, jeśli zgadniesz niepoprawnie, dostaniesz fałszywe informacje.",
+      "name": "Mistrz Zagadek"
+    },
+    "ravenkeeper": {
+      "ability": "Jeżeli umrzesz w nocy, zostaniesz obudzony aby wybrać gracza: poznasz jego postać.",
+      "flavor": "Moje ptaki mnie pomszczą! Lećcie! Lećcie, moje słodkie i oddane zwierzaki! Do dworu i nad rzekę! Nad uliczki i na salony! Lećcie!",
+      "name": "Hodowca kruków",
+      "other": "Jeżeli Hodowca kruków umarł tej nocy, Hodowca kruków wybiera gracza. Pokaż żeton postaci tego gracza."
+    },
+    "recluse": {
+      "ability": "Możesz pokazywać się jako zły oraz jako Sługus lub Demon, nawet po śmierci.",
+      "name": "Odludek"
+    },
+    "revolutionary": {
+      "name": "Rewolucjonista"
+    },
+    "riot": {
+      "ability": "3-ciego dnia Sługusi stają się Zadymą, a nominowani gracze umierają od razu, ale natychmiast nominują kogoś żywego. Jest to obowiązkowe.",
+      "flavor": "Larga vida a la revolución! Mi revolucion!",
+      "name": "Zadyma"
+    },
+    "sage": {
+      "name": "Mędrzec"
+    },
+    "sailor": {
+      "ability": "Każdej nocy wybierz gracza: jeden z was jest pijany do zmierzchu. Nie możesz umrzeć.",
+      "name": "Żeglarz"
+    },
+    "saint": {
+      "ability": "Jeżeli umrzesz w wyniku egzekucji, twoja drużyna przegrywa.",
+      "flavor": "Mądrość rodzi pokój. Cierpliwość rodzi mądrość. Nie lękaj się, bo nadejdzie czas, gdy i lęk przeminie. Módlmy się, niech jedność naszej wizji uczyni z nas wszystkich świętych.",
+      "name": "Święty"
+    },
+    "scapegoat": {
+      "name": "Kozioł Ofiarny"
+    },
+    "scarletwoman": {
+      "ability": "Jeżeli żyje 5 lub więcej graczy, a Demon ginie, stajesz się Demonem. (Podróżnicy się nie liczą)",
+      "flavor": "Pokazałeś mi sekrety Rady Purpurowego Ognia. Legliśmy razem w ogniu i pożądaniu i bestialskiej komunii, jestem twą wieczną służką. Ale tej nocy, moje kochanie, jam jest twoją panią.",
+      "name": "Kochanica Diabła",
+      "other": "Jeżeli Kochanica diabła stała się Demonem, pokaż kartę *JESTEŚ* i żeton Demona."
+    },
+    "seamstress": {
+      "name": "Szwaczka"
+    },
+    "sentinel": {
+      "name": "Strażnik"
+    },
+    "shabaloth": {
+      "flavor": "Blarg f'taag nm mataan! No sho gumtha m'sik na yuuu. Fluuuuuuuuurg h-sikkkh.",
+      "name": "Shabaloth"
+    },
+    "shugenja": {
+      "flavor": "これは夢。それも夢。すべて夢です。",
+      "name": "Shugenja"
+    },
+    "slayer": {
+      "flavor": "Umieraj!",
+      "name": "Pogromca"
+    },
+    "snakecharmer": {
+      "name": "Zaklinacz Węży"
+    },
+    "snitch": {
+      "name": "Kapuś"
+    },
+    "soldier": {
+      "name": "Żołnierz"
+    },
+    "spy": {
+      "ability": "Każdej nocy zaglądasz do Grymuaru. Możesz pokazać się jako dobry i jako Mieszczanin lub Outsider, nawet po śmierci.",
+      "first": "Pokaż Grymuar na tak długo, jak Szpieg potrzebuje.",
+      "flavor": "Każdy gorzelnik warty swego trunku wie, że żadna mikstura nie powoduje więcej kłopotów niż ta, która sprawia, że szpiedzy się mnożą.",
+      "name": "Szpieg",
+      "other": "Pokaż Grymuar na tak długo, jak Szpieg potrzebuje."
+    },
+    "stormcatcher": {
+      "name": "Łowca Burz"
+    },
+    "summoner": {
+      "flavor": "Bądźcie pozdrowieni, strażnicy północy, przez rozum mój rozcięci zostajecie. Bądźcie pozdrowieni, strażnicy wschodu, przez wolę moją ujarzmieni. Bądźcie pozdrowieni, strażnicy południa, przez to, co poza światem leży, objawia się tajemnica. Bądźcie pozdrowieni, strażnicy zachodu, wy, co w ciemności tarczą stoicie.",
+      "name": "Przyzywacz",
+      "other": "Zamień przypominajkę Przyzywacza na odpowiedni numer nocy. Jeżeli to noc 3-cia, Przyzywacz wybiera gracza i Demona. Uśpij Przyzywacza. Obudź wybranego gracza. Pokaż mu kartę *JESTEŚ*, kciuk w dół (zły) i wybrany żeton Demona."
+    },
+    "sweetheart": {
+      "ability": "Gdy umrzesz, od tego momentu 1 gracz staje się pijany .",
+      "other": "Po śmierci Cukiereczka jeden z graczy natychmiast staje się pijany. Jeżeli jeszcze tego nie zrobiłeś, zrób to teraz. :reminder:"
+    },
+    "tealady": {
+      "name": "Herbaciarka"
+    },
+    "thief": {
+      "name": "Złodziej"
+    },
+    "tor": {
+      "ability": "Gracze nie znają swojej postaci ani przynależności. Dowiaduję się o nich po śmierci.",
+      "first": "Jeśli tej nocy zmarł gracz, pokaż mu kartę informacyjną *JESTEŚ*, żeton postaci i kciuk do góry bądź w dół (dobry/zły).",
+      "name": "Tor"
+    },
+    "towncrier": {
+      "name": "Krzykacz Miejski"
+    },
+    "undertaker": {
+      "ability": "Każdej nocy* dowiadujesz się, jaka postać zmarła dziś w wyniku egzekucji.",
+      "flavor": "Hmmm...co my tu mamy? Lewy but jest zdarty aż do cholewy, z odłamkami krzesiwa pod językiem. To odzienie wojskowego.",
+      "name": "Grabarz",
+      "other": "Jeżeli jakiś gracz został dziś stracony, pokaż jego żeton postaci."
+    },
+    "vigormortis": {
+      "ability": "Każdej nocy* wybierz gracza: umiera. Sługusi zabici w ten sposób zachowują swoją umiejętność i zatruwają 1 sąsiadującego Mieszczanina. [-1 Outsider]",
+      "name": "Vigormortis"
+    },
+    "villageidiot": {
+      "ability": "Każdej nocy wybierz gracza: poznajesz jego przynależność. [+0 do +2 Wioskowych głupków, 1 z dodatkowych jest pijany]",
+      "first": "Wybierz pijanego Wioskowego głupka. Obudź pojedynczo każdego Wioskowego głupka, żeby wybrał gracza, pokaż kciukiem dobry albo zły zgodnie z przynależnością tego gracza.",
+      "flavor": "Róże są niebieskie, a fiołki czerwone. Ma to sens, jeśli jest odwrócone.",
+      "name": "Wioskowy Głupek",
+      "other": "Obudź pojedynczo każdego Wioskowego głupka, żeby wybrał gracza, pokaż kciukiem dobry albo zły zgodnie z przynależnością tego gracza."
+    },
+    "virgin": {
+      "ability": "Gdy zostaniesz nominowany po raz pierwszy, jeżeli nominował cię Mieszczanin, zostaje on natychmiast stracony.",
+      "flavor": "Jestem czysta. Niech ci, którzy są bez grzechu, ukorzą się i cierpią za mnie. Moja reputacja nie zostanie splamiona waszymi pełnymi jadu oskarżeniami.",
+      "name": "Dziewica"
+    },
+    "vizier": {
+      "name": "Wezyr"
+    },
+    "vortox": {
+      "name": "Vortox"
+    },
+    "voudon": {
+      "name": "Voudon"
+    },
+    "washerwoman": {
+      "ability": "Zaczynasz grę wiedząc, że 1 z 2 graczy jest konkretnym Mieszczaninem.",
+      "first": "Pokaż żeton Mieszczanina. Wskaż obu graczy oznaczonych *MIESZCZANIN* i *PODPUCHA*.",
+      "flavor": "Ślady krwi na smokingu? Nie, to tylko trochę wina. Ale gapa.",
+      "name": "Praczka"
+    },
+    "widow": {
+      "name": "Wdowa"
+    },
+    "wizard": {
+      "name": "Czarodziej"
+    },
+    "wraith": {
+      "name": "Upiór"
+    },
+    "xaan": {
+      "ability": "Nocy X wszyscy Mieszczanie są zatruci do zmierzchu. [X Outsiderów]",
+      "first": "Oznacz Xaana przypominajką *NOC 1*. Jeżeli X to 1, oznacz Xaana przypominajką *X*. :reminder: :reminder:",
+      "flavor": "I tak oto upadają. Jeden po drugim. Dwójkami, trójkami, pięciorgiem.",
+      "name": "Xaan",
+      "other": "Zmień przypominajkę Xaana na odpowiednią noc. Jeżeli jest to noc X, oznacz Xaana przypominajką *X*. :reminder: :reminder:"
+    },
+    "yaggababble": {
+      "ability": "Zaczynasz grę znając tajemną frazę. Za każdym razem, gdy wypowiesz ją publicznie, jakiś gracz może umrzeć.",
+      "first": "Wybierz tajemną frazę. Obudź Yaggababble i przekaż frazę.",
+      "flavor": "Zabójstwo przy Rue Morgue? Фальшивые новости! Psy na wrzosowisku Baskerville? Фальшивые новости! Śmierć podczas rejsu na Nilu? Фальшивые новости!",
+      "name": "Yaggababble",
+      "other": "Za każde wypowiedzenie przez Yaggababble tajemnej frazy, możesz wybrać gracza. Umiera. :reminder:"
+    },
+    "zealot": {
+      "name": "Zelota"
+    },
+    "zenomancer": {
+      "name": "Zenomanta"
+    },
+    "zombuul": {
+      "ability": "Każdej nocy*, jeżeli nikt nie zginął tego dnia, wybierz gracza: umiera. Za pierwszym razem gdybyś miał umrzeć żyjesz, ale pokazujesz się jako martwy.",
+      "name": "Zombuul"
+    }
+  }
+}
